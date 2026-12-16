@@ -1,0 +1,13 @@
+problème,quantité,décision
+Infinis,82 202,Remplacer par NaN
+NaN,5 040,"Garder pour XGBoost/LightGBM, imputer par la médiane (train) pour Random Forest"
+Doublons exacts,212,Supprimer
+Négatifs,6 colonnes,"Init_Win = -1 gardé, Header Length et min_seg_size_forward -> NaN"
+Constantes,12,Supprimer
+Quasi constantes,22,"Garder les flags liés à la cible, supprimer les autres"
+Identifiants,5,Supprimer
+Outliers,25-31 %,Conserver
+Label UDP-lag/UDPLag,2 classes,Fusionner
+Label WebDDoS,10,Exclure de l'échantillon ou évaluer à part
+Variables jumelles,"|r| > 0,95",Garder une par groupe
+source_file,1,Exclure (fuite)

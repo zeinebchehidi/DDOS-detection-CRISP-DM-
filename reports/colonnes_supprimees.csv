@@ -1,0 +1,66 @@
+colonne,raison
+Unnamed: 0,identifiant
+Flow ID,identifiant
+Source IP,identifiant
+Destination IP,identifiant
+Timestamp,identifiant
+source_file,métadonnée (fuite)
+Bwd PSH Flags,constante
+Fwd URG Flags,constante
+Bwd URG Flags,constante
+FIN Flag Count,constante
+PSH Flag Count,constante
+ECE Flag Count,constante
+Fwd Avg Bytes/Bulk,constante
+Fwd Avg Packets/Bulk,constante
+Fwd Avg Bulk Rate,constante
+Bwd Avg Bytes/Bulk,constante
+Bwd Avg Packets/Bulk,constante
+Bwd Avg Bulk Rate,constante
+Bwd Packet Length Std,quasi constante (sans lien avec une classe)
+Bwd IAT Std,quasi constante (sans lien avec une classe)
+Fwd PSH Flags,quasi constante (sans lien avec une classe)
+SYN Flag Count,quasi constante (sans lien avec une classe)
+RST Flag Count,quasi constante (sans lien avec une classe)
+Active Std,quasi constante (sans lien avec une classe)
+Idle Std,quasi constante (sans lien avec une classe)
+Init_Win_bytes_forward,redondante avec ACK Flag Count
+Protocol,redondante avec ACK Flag Count
+Fwd Packet Length Mean,redondante avec Avg Fwd Segment Size
+Packet Length Mean,redondante avec Avg Fwd Segment Size
+Fwd Packet Length Min,redondante avec Avg Fwd Segment Size
+Min Packet Length,redondante avec Avg Fwd Segment Size
+Fwd Packet Length Max,redondante avec Avg Fwd Segment Size
+Max Packet Length,redondante avec Avg Fwd Segment Size
+Average Packet Size,redondante avec Avg Fwd Segment Size
+Total Length of Fwd Packets,redondante avec Subflow Fwd Bytes
+Packet Length Variance,redondante avec Packet Length Std
+Fwd Packet Length Std,redondante avec Packet Length Std
+Subflow Fwd Packets,redondante avec Total Fwd Packets
+Fwd IAT Std,redondante avec Total Fwd Packets
+Total Backward Packets,redondante avec Subflow Bwd Packets
+Bwd Header Length,redondante avec Subflow Bwd Packets
+Bwd Packets/s,redondante avec Subflow Bwd Packets
+Init_Win_bytes_backward,redondante avec Subflow Bwd Packets
+Bwd IAT Total,redondante avec Subflow Bwd Packets
+Bwd IAT Max,redondante avec Subflow Bwd Packets
+Bwd IAT Mean,redondante avec Subflow Bwd Packets
+Avg Bwd Segment Size,redondante avec Bwd Packet Length Max
+Bwd Packet Length Mean,redondante avec Bwd Packet Length Max
+Total Length of Bwd Packets,redondante avec Bwd Packet Length Max
+Subflow Bwd Bytes,redondante avec Bwd Packet Length Max
+Bwd Packet Length Min,redondante avec Bwd Packet Length Max
+Fwd IAT Total,redondante avec Flow Packets/s
+Fwd IAT Max,redondante avec Flow Packets/s
+Flow Duration,redondante avec Flow Packets/s
+Flow IAT Max,redondante avec Flow Packets/s
+Fwd IAT Mean,redondante avec Flow Packets/s
+Flow IAT Mean,redondante avec Flow Packets/s
+Fwd Packets/s,redondante avec Flow Packets/s
+Fwd IAT Min,redondante avec Flow IAT Min
+Fwd Header Length.1,redondante avec Fwd Header Length
+Idle Mean,redondante avec Idle Min
+Idle Max,redondante avec Idle Min
+Active Max,redondante avec Idle Min
+Active Mean,redondante avec Idle Min
+Active Min,redondante avec Idle Min

@@ -1,0 +1,13 @@
+problème,unité,quantité,pourcentage
+Valeurs manquantes (NaN),lignes,5040,0.358
+Valeurs infinies (durée nulle),lignes,43621,3.097
+Doublons exacts,lignes,212,0.015
+Durée de flux <= 0,lignes,43621,3.097
+Timestamp illisibles,lignes,0,0.0
+Variantes de la cible,lignes,7353,0.522
+Variables avec >5 % d'outliers,colonnes,32,39.024
+Colonnes constantes,colonnes,12,14.634
+Colonnes quasi constantes,colonnes,22,26.829
+Colonnes identifiants,colonnes,5,6.098
+Code -1 (Init_Win_bytes) : normal,lignes,1361352,96.649
+"Négatifs aberrants (Header Length, min_seg_size)",lignes,227340,16.14

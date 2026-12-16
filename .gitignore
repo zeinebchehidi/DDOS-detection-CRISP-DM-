@@ -9,6 +9,7 @@ CSV-03-11/
 *.zip
 *.csv
 data/
+!reports/*.csv
 
 # Fichiers Word et temporaires
 ~$*

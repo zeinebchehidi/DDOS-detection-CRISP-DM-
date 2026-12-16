@@ -1,0 +1,23 @@
+feature
+Source Port
+Destination Port
+Total Fwd Packets
+Bwd Packet Length Max
+Flow Bytes/s
+Flow Packets/s
+Flow IAT Std
+Flow IAT Min
+Bwd IAT Min
+Fwd Header Length
+Packet Length Std
+ACK Flag Count
+URG Flag Count
+CWE Flag Count
+Down/Up Ratio
+Avg Fwd Segment Size
+Subflow Fwd Bytes
+Subflow Bwd Packets
+act_data_pkt_fwd
+min_seg_size_forward
+Idle Min
+Inbound

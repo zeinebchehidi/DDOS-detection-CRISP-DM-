@@ -1,0 +1,90 @@
+colonne,type_pandas,nb_distincts,exemple,role,decision
+Unnamed: 0,int64,302025,15326,identifiant,identifiant
+Flow ID,str,1382167,172.16.0.5-192.168.50.1-706-52194-17,identifiant,identifiant
+Source IP,str,221,172.16.0.5,identifiant,identifiant
+Source Port,int64,60922,706,feature,garder
+Destination IP,str,383,192.168.50.1,identifiant,identifiant
+Destination Port,int64,65535,52194,feature,garder
+Protocol,int64,3,17,feature,redondante avec ACK Flag Count
+Timestamp,str,1408309,2018-12-01 11:06:14.995367,identifiant,identifiant
+Flow Duration,int64,104974,1,feature,redondante avec Flow Packets/s
+Total Fwd Packets,int64,211,2,feature,garder
+Total Backward Packets,int64,103,0,feature,redondante avec Subflow Bwd Packets
+Total Length of Fwd Packets,float64,2167,2944.0,feature,redondante avec Subflow Fwd Bytes
+Total Length of Bwd Packets,float64,453,0.0,feature,redondante avec Bwd Packet Length Max
+Fwd Packet Length Max,float64,1322,1472.0,feature,redondante avec Avg Fwd Segment Size
+Fwd Packet Length Min,float64,1252,1472.0,feature,redondante avec Avg Fwd Segment Size
+Fwd Packet Length Mean,float64,2235,1472.0,feature,redondante avec Avg Fwd Segment Size
+Fwd Packet Length Std,float64,1073,0.0,feature,redondante avec Packet Length Std
+Bwd Packet Length Max,float64,248,0.0,feature,garder
+Bwd Packet Length Min,float64,127,0.0,feature,redondante avec Bwd Packet Length Max
+Bwd Packet Length Mean,float64,490,0.0,feature,redondante avec Bwd Packet Length Max
+Bwd Packet Length Std,float64,379,0.0,feature,quasi constante (sans lien avec une classe)
+Flow Bytes/s,float64,128937,2944000000.0,feature,garder
+Flow Packets/s,float64,114774,2000000.0,feature,garder
+Flow IAT Mean,float64,118785,1.0,feature,redondante avec Flow Packets/s
+Flow IAT Std,float64,201606,0.0,feature,garder
+Flow IAT Max,float64,74525,1.0,feature,redondante avec Flow Packets/s
+Flow IAT Min,float64,390,1.0,feature,garder
+Fwd IAT Total,float64,104166,1.0,feature,redondante avec Flow Packets/s
+Fwd IAT Mean,float64,117770,1.0,feature,redondante avec Flow Packets/s
+Fwd IAT Std,float64,199499,0.0,feature,redondante avec Total Fwd Packets
+Fwd IAT Max,float64,73677,1.0,feature,redondante avec Flow Packets/s
+Fwd IAT Min,float64,282,1.0,feature,redondante avec Flow IAT Min
+Bwd IAT Total,float64,7179,0.0,feature,redondante avec Subflow Bwd Packets
+Bwd IAT Mean,float64,7195,0.0,feature,redondante avec Subflow Bwd Packets
+Bwd IAT Std,float64,7130,0.0,feature,quasi constante (sans lien avec une classe)
+Bwd IAT Max,float64,7173,0.0,feature,redondante avec Subflow Bwd Packets
+Bwd IAT Min,float64,80,0.0,feature,garder
+Fwd PSH Flags,int64,2,0,feature,quasi constante (sans lien avec une classe)
+Bwd PSH Flags,int64,1,0,constante,constante
+Fwd URG Flags,int64,1,0,constante,constante
+Bwd URG Flags,int64,1,0,constante,constante
+Fwd Header Length,int64,2786,-2,feature,garder
+Bwd Header Length,int64,208,0,feature,redondante avec Subflow Bwd Packets
+Fwd Packets/s,float64,114640,2000000.0,feature,redondante avec Flow Packets/s
+Bwd Packets/s,float64,12425,0.0,feature,redondante avec Subflow Bwd Packets
+Min Packet Length,float64,1251,1472.0,feature,redondante avec Avg Fwd Segment Size
+Max Packet Length,float64,1363,1472.0,feature,redondante avec Avg Fwd Segment Size
+Packet Length Mean,float64,2638,1472.0,feature,redondante avec Avg Fwd Segment Size
+Packet Length Std,float64,1241,0.0,feature,garder
+Packet Length Variance,float64,1318,0.0,feature,redondante avec Packet Length Std
+FIN Flag Count,int64,1,0,constante,constante
+SYN Flag Count,int64,2,0,feature,quasi constante (sans lien avec une classe)
+RST Flag Count,int64,2,0,feature,quasi constante (sans lien avec une classe)
+PSH Flag Count,int64,1,0,constante,constante
+ACK Flag Count,int64,2,0,feature,garder
+URG Flag Count,int64,2,0,feature,garder
+CWE Flag Count,int64,2,0,feature,garder
+ECE Flag Count,int64,1,0,constante,constante
+Down/Up Ratio,float64,10,0.0,feature,garder
+Average Packet Size,float64,2956,2208.0,feature,redondante avec Avg Fwd Segment Size
+Avg Fwd Segment Size,float64,2137,1472.0,feature,garder
+Avg Bwd Segment Size,float64,485,0.0,feature,redondante avec Bwd Packet Length Max
+Fwd Header Length.1,int64,2786,-2,feature,redondante avec Fwd Header Length
+Fwd Avg Bytes/Bulk,int64,1,0,constante,constante
+Fwd Avg Packets/Bulk,int64,1,0,constante,constante
+Fwd Avg Bulk Rate,int64,1,0,constante,constante
+Bwd Avg Bytes/Bulk,int64,1,0,constante,constante
+Bwd Avg Packets/Bulk,int64,1,0,constante,constante
+Bwd Avg Bulk Rate,int64,1,0,constante,constante
+Subflow Fwd Packets,int64,211,2,feature,redondante avec Total Fwd Packets
+Subflow Fwd Bytes,int64,2167,2944,feature,garder
+Subflow Bwd Packets,int64,103,0,feature,garder
+Subflow Bwd Bytes,int64,453,0,feature,redondante avec Bwd Packet Length Max
+Init_Win_bytes_forward,int64,327,-1,feature,redondante avec ACK Flag Count
+Init_Win_bytes_backward,int64,277,-1,feature,redondante avec Subflow Bwd Packets
+act_data_pkt_fwd,int64,201,1,feature,garder
+min_seg_size_forward,int64,1401,-1,feature,garder
+Active Mean,float64,3666,0.0,feature,redondante avec Idle Min
+Active Std,float64,6520,0.0,feature,quasi constante (sans lien avec une classe)
+Active Max,float64,2374,0.0,feature,redondante avec Idle Min
+Active Min,float64,497,0.0,feature,redondante avec Idle Min
+Idle Mean,float64,15522,0.0,feature,redondante avec Idle Min
+Idle Std,float64,13700,0.0,feature,quasi constante (sans lien avec une classe)
+Idle Max,float64,15510,0.0,feature,redondante avec Idle Min
+Idle Min,float64,15473,0.0,feature,garder
+SimillarHTTP,object,57,0,feature,à encoder (texte)
+Inbound,int64,2,1,feature,garder
+Label,str,19,DrDoS_DNS,cible,cible
+source_file,str,18,01-12/DrDoS_DNS.csv,métadonnée,métadonnée (fuite)

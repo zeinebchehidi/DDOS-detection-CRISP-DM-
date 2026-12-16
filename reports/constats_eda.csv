@@ -1,0 +1,9 @@
+constat,chiffre clé,impact sur la suite
+1. Volume,"70 427 637 lignes, 31,1 Go, 18 fichiers",Échantillon de 2 % (1 408 554 lignes)
+2. Cible déséquilibrée,"19 classes : TFTP 28,5 %, BENIGN 0,16 %, WebDDoS 439 lignes","Découpage stratifié, pondération, F1 macro"
+3. Qualité correcte,"NaN 0,36 %, infinis 3,1 % (durée nulle), doublons 0,015 %, négatifs aberrants 16.1 %",Nettoyage simple
+4. Colonnes inutiles,"12 constantes, 5 identifiants, 1 métadonnée",Suppression
+5. Distributions extrêmes,"Skew jusqu'à 615, kurtosis jusqu'à 449 000, outliers 25-31 %","Garder les outliers, modèles à base d'arbres"
+6. Forte redondance,82 variables numériques -> 22 retenues,Dimension réduite
+7. Variables discriminantes,"Tailles de paquets (eta2 0,90), ACK Flag (V 0,98), Init_Win_bytes (eta2 0,78)",Variables clés du modèle
+8. Étiquette ambiguë,UDP-lag et UDPLag,Fusionner en une classe
