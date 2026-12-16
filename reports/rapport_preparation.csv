@@ -1,0 +1,14 @@
+élément,valeur
+Lignes de départ (échantillon),1408554
+Doublons supprimés,212
+Classe écartée (WebDDoS),10
+Lignes après préparation,1408332
+Lignes d'apprentissage,1126666
+Lignes de test,281666
+Colonnes de départ,89
+Variables finales (sans Label),24
+Classes (cible),17
+NaN dans la version avec NaN (train),392432
+NaN dans la version avec NaN (test),97838
+NaN dans la version imputée (train),0
+NaN dans la version imputée (test),0

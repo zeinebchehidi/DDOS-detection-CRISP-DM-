@@ -1,0 +1,13 @@
+ordre,tâche,détail
+1,Charger l'échantillon,echantillon.pkl
+2,Supprimer les doublons exacts,212 lignes
+3,Fusionner UDP-lag et UDPLag,2 classes -> 1
+4,Remplacer inf par NaN,43 621 lignes
+5,Négatifs aberrants -> NaN,"Header Length, min_seg_size_forward"
+6,Garder le code -1,Init_Win_bytes_*
+7,Garder les variables retenues + Label,22 variables
+8,Traiter WebDDoS,classe trop rare
+9,Découpage train / test stratifié,80 / 20
+10,Imputer les NaN par la médiane (train),pour Random Forest
+11,Gérer le déséquilibre,poids des classes
+12,Sauvegarder train.pkl et test.pkl,pour la modélisation
