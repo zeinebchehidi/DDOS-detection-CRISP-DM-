@@ -10,6 +10,10 @@ CSV-03-11/
 *.csv
 data/
 !reports/*.csv
+models/
+*.joblib
+*.json
+xgboost.json
 
 # Fichiers Word et temporaires
 ~$*
